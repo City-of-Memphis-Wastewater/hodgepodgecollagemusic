@@ -1,0 +1,26 @@
+
+body {
+    margin: 0;
+    padding: 24px;
+    background: #111;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 24px;
+}
+
+a {
+    color: white;
+    font-size: 18px;
+}
