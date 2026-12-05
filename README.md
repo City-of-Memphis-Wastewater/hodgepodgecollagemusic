@@ -1,1 +1,1 @@
-Inta: @hodge_podge_collage
+Insta: @hodge_podge_collage
